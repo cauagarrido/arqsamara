@@ -1,0 +1,123 @@
+{
+  "name": "Samara Mercês",
+  "role": "Arquitetura & Interiores",
+  "bio": "Todo dia é um lindo dia para criar coisas novas.",
+  "portrait": "./images/samara.webp",
+  "contact": {
+    "eyebrow": "Contato",
+    "title": "Vamos conversar?",
+    "description": "Conte o que você imagina para o seu espaço. A primeira conversa serve para entender o projeto, o lugar e o tempo.",
+    "cta": "Conversar pelo WhatsApp"
+  },
+  "instagram": "https://www.instagram.com/arqsamara/",
+  "hero": {
+    "image": "./images/estar-1.webp",
+    "alt": "Sala com estante de madeira, iluminação indireta e televisão integrada",
+    "kicker": "Arquitetura & Interiores",
+    "title": "Arquitetura que acolhe",
+    "titleEm": "o cotidiano",
+    "description": "Projetos residenciais e comerciais em que luz natural, madeira e marcenaria desenhada no detalhe se encontram com o jeito de viver de cada cliente.",
+    "cta": "Conheça o portfólio"
+  },
+  "about": {
+    "eyebrow": "Sobre mim",
+    "title": "Lorem ipsum dolor sit amet",
+    "paragraphs": [
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    ],
+    "image": "./images/samara.webp",
+    "imageAlt": "Retrato de Samara Mercês",
+    "imageNote": "Samara Mercês · Arquiteta",
+    "link": "Falar sobre um projeto"
+  },
+  "studio": {
+    "eyebrow": "O escritório",
+    "title": "Consectetur adipiscing elit",
+    "paragraphs": [
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet.",
+      "Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu ad litora torquent per conubia nostra."
+    ],
+    "image": "./images/escritorio-3.webp",
+    "imageAlt": "Bancada de trabalho em madeira com prateleiras iluminadas",
+    "imageNote": "Lorem ipsum dolor sit amet",
+    "signature": "Samara Mercês",
+    "signatureRole": "Arquiteta"
+  },
+  "projectsIntro": {
+    "eyebrow": "Portfólio",
+    "title": "Projetos",
+    "description": "Residências, interiores e espaços de trabalho. Selecione um projeto para ver a galeria completa."
+  },
+  "projects": [
+    {
+      "title": "Escada suspensa",
+      "images": [
+        "./images/escada-1.webp"
+      ],
+      "description": "Um espaço marcado pela leveza, sofisticação e atenção aos detalhes. Neste projeto, a escada deixa de ser apenas um elemento funcional e se torna protagonista da composição. A iluminação integrada valoriza suas linhas, enquanto a combinação de tons claros, madeira e detalhes em dourado cria uma atmosfera elegante e acolhedora. Um ambiente pensado para impressionar sem excessos.",
+      "url": "https://www.instagram.com/arqsamara/p/DZXsmw8x4D_/",
+      "category": "Residenciais"
+    },
+    {
+      "title": "Sala em madeira",
+      "images": [
+        "./images/estar-1.webp"
+      ],
+      "description": "Madeira, iluminação indireta e um projeto pensado nos mínimos detalhes.",
+      "url": "https://www.instagram.com/arqsamara/p/DZAQLxHEbHj/",
+      "category": "Residenciais"
+    },
+    {
+      "title": "Fachada ao entardecer",
+      "images": [
+        "./images/fachada-1.webp",
+        "./images/fachada-2.webp"
+      ],
+      "description": "Linhas retas, volumes marcantes e uma iluminação que valoriza cada detalhe da composição. Nesta fachada, a combinação entre texturas, tons sóbrios e iluminação cênica cria uma presença elegante e contemporânea, transformando a chegada à residência em uma experiência visual única.",
+      "url": "https://www.instagram.com/arqsamara/p/DZFneT0jRDf/",
+      "category": "Residenciais"
+    },
+    {
+      "title": "Quarto gamer",
+      "images": [
+        "./images/gamer-1.webp",
+        "./images/gamer-2.webp",
+        "./images/gamer-3.webp"
+      ],
+      "description": "A adolescência é uma fase de descobertas, mudanças e construção de identidade. Por isso, este quarto foi projetado para ser mais do que um lugar para dormir. A proposta foi criar um ambiente que refletisse os gostos do morador, integrando espaço gamer, área de estudos e momentos de descanso em uma composição moderna, acolhedora e funcional. Porque um bom projeto também conta a história de quem vive nele.",
+      "url": "https://www.instagram.com/arqsamara/p/DZDGIQ0EXvw/",
+      "category": "Residenciais"
+    },
+    {
+      "title": "Quarto de infância",
+      "images": [
+        "./images/infantil-1.webp",
+        "./images/infantil-2.webp"
+      ],
+      "description": "Delicadeza, aconchego e funcionalidade em cada detalhe. Neste quarto infantil, a proposta foi criar um ambiente leve e acolhedor, combinando tons suaves, marcenaria personalizada e elementos lúdicos que estimulam a imaginação sem abrir mão da organização. Um espaço pensado para acolher a infância, criar memórias e acompanhar cada fase do crescimento.",
+      "url": "https://www.instagram.com/arqsamara/p/DZITJQIDQkz/",
+      "category": "Residenciais"
+    },
+    {
+      "title": "Casa duplex",
+      "images": [
+        "./images/duplex-1.webp"
+      ],
+      "description": "Um espaço onde design e aconchego se encontram. Essa casa duplex de 7x13m traz a harmonia dos tons de cinza com o calor da madeira, criando um lar moderno e acolhedor.",
+      "url": "https://www.instagram.com/arqsamara/p/DE5pVyixWB5/",
+      "category": "Residenciais"
+    },
+    {
+      "title": "Escritório em tons naturais",
+      "images": [
+        "./images/escritorio-1.webp",
+        "./images/escritorio-2.webp",
+        "./images/escritorio-3.webp"
+      ],
+      "description": "Nada como trabalhar em um espaço que inspira, não é? Este escritório traz luz, leveza e um toque de elegância para o dia a dia.",
+      "url": "https://www.instagram.com/arqsamara/p/DFD1BZ1x5T2/",
+      "category": "Comerciais"
+    }
+  ]
+}
